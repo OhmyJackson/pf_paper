@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+cache/
+/pf_paper/
+/analysis/outputs/
+node_modules/
+dist/
+/road-network-vulnerability-map/experiments/**/outputs/
+/docs/working-notes/github_newwork_analysis_overlap_assessment.md
+/docs/working-notes/path_forcedness_pivot_to_product_and_linkedin.md

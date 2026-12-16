@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820">
+  <defs>
+    <style>
+      .title { font-family: Arial, sans-serif; font-size: 34px; font-weight: 700; fill: #18202a; }
+      .subtitle { font-family: Arial, sans-serif; font-size: 18px; fill: #4a5563; }
+      .box-title { font-family: Arial, sans-serif; font-size: 22px; font-weight: 700; fill: #18202a; }
+      .box-text { font-family: Arial, sans-serif; font-size: 17px; fill: #2d3748; }
+      .small { font-family: Arial, sans-serif; font-size: 15px; fill: #4a5563; }
+      .existing { fill: #eef3f8; stroke: #778899; stroke-width: 2; }
+      .pf { fill: #fff3c4; stroke: #b98200; stroke-width: 3; }
+      .gap { fill: #ffffff; stroke: #b98200; stroke-width: 2; stroke-dasharray: 8 6; }
+      .arrow { stroke: #667085; stroke-width: 2.2; fill: none; marker-end: url(#arrowhead); }
+      .pfarrow { stroke: #b98200; stroke-width: 2.6; fill: none; marker-end: url(#pfarrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#667085"/>
+    </marker>
+    <marker id="pfarrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#b98200"/>
+    </marker>
+  </defs>
+
+  <rect width="1400" height="820" fill="#ffffff"/>
+  <text x="70" y="70" class="title">Conceptual Position of Path Forcedness</text>
+  <text x="70" y="105" class="subtitle">Existing link measures answer related but different questions. Path Forcedness targets normal-state exposure to alternative-poor shortest paths.</text>
+
+  <rect x="70" y="170" width="280" height="190" rx="14" class="existing"/>
+  <text x="100" y="215" class="box-title">Betweenness</text>
+  <text x="100" y="255" class="box-text">Question:</text>
+  <text x="100" y="285" class="small">Which links appear on many</text>
+  <text x="100" y="308" class="small">shortest paths?</text>
+  <text x="100" y="340" class="small">Output: path-frequency ranking</text>
+
+  <rect x="410" y="170" width="280" height="190" rx="14" class="existing"/>
+  <text x="440" y="215" class="box-title">Removal Impact</text>
+  <text x="440" y="255" class="box-text">Question:</text>
+  <text x="440" y="285" class="small">Which links cause large loss</text>
+  <text x="440" y="308" class="small">when removed?</text>
+  <text x="440" y="340" class="small">Delta, information, vital edge</text>
+
+  <rect x="750" y="170" width="280" height="190" rx="14" class="existing"/>
+  <text x="780" y="215" class="box-title">Rerouting Value</text>
+  <text x="780" y="255" class="box-text">Question:</text>
+  <text x="780" y="285" class="small">Which links serve as useful</text>
+  <text x="780" y="308" class="small">backups after disruption?</text>
+  <text x="780" y="340" class="small">Redundancy, diversion routes</text>
+
+  <rect x="1090" y="170" width="240" height="190" rx="14" class="gap"/>
+  <text x="1120" y="215" class="box-title">Gap</text>
+  <text x="1120" y="255" class="box-text">Question:</text>
+  <text x="1120" y="285" class="small">Which links lie on shortest</text>
+  <text x="1120" y="308" class="small">paths whose next-best routes</text>
+  <text x="1120" y="331" class="small">are much costlier?</text>
+
+  <path d="M350 265 L410 265" class="arrow"/>
+  <path d="M690 265 L750 265" class="arrow"/>
+  <path d="M1030 265 L1090 265" class="arrow"/>
+
+  <rect x="290" y="500" width="820" height="200" rx="18" class="pf"/>
+  <text x="330" y="550" class="box-title">Path Forcedness</text>
+  <text x="330" y="590" class="box-text">OD-level alternative-cost gap:</text>
+  <text x="590" y="590" class="box-text">PF_st = ln(L2 / L1)</text>
+  <text x="330" y="630" class="box-text">Edge attribution:</text>
+  <text x="510" y="630" class="box-text">assign PF_st to edges on the shortest path</text>
+  <text x="330" y="670" class="box-text">Edge aggregation:</text>
+  <text x="510" y="670" class="box-text">median over sampled OD pairs</text>
+
+  <path d="M1210 360 C1210 455 960 500 930 500" class="pfarrow"/>
+  <text x="845" y="745" class="small">Interpretation: edge-level exposure to alternative-poor shortest paths, not edge-specific removal impact.</text>
+</svg>
