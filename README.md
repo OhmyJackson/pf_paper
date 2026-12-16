@@ -4,6 +4,8 @@
 
 ## 연구 자료
 
+- [일산동구·서울 중구 OD 규모별 계산시간과 XGBoost 정확도](road-network-vulnerability-map/experiments/od_scaling/)에서 5천·1만·2만 5천 쌍 실험과 RI 검증 결과를 확인할 수 있습니다.
+
 - [분석 노트북](notebook.ipynb)과 [계산 코드](pf.py)에서 출발해 [기존 분석 결과](outputs/)를 확인할 수 있습니다.
 - [PF와 도로 구간 제거 영향 비교](analysis/pf_vs_replacement_findings.md)에서는 같은 도로망에서 두 지표를 다시 계산했습니다. [순위 산점도](analysis/pf_current_vs_replacement_rank_rank.png)와 [상위 구간 중복률](analysis/pf_current_vs_replacement_topk_overlap.png)을 함께 볼 수 있습니다.
 - [개념도](figures/), [논문 노트](notes/), [연구 과정 기록](docs/working-notes/)에는 초기 가설과 이후 재검토 내용이 함께 담겨 있습니다.
