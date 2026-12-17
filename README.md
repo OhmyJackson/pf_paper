@@ -4,6 +4,8 @@
 
 ## 연구 자료
 
+- [전수 OD 기반 최신 RI와 Betweenness](road-network-vulnerability-map/experiments/od_scaling/mean_ri/)에서는 도로 제거 전후의 일반화 비용 차이를 평균해 RI를 계산합니다. [RI 산식별 분류 성능](road-network-vulnerability-map/experiments/od_scaling/ri_class/summary.csv)도 비교할 수 있습니다.
+
 - [일산동구·서울 중구 OD 규모별 계산시간과 XGBoost 정확도](road-network-vulnerability-map/experiments/od_scaling/)에서 5천·1만·2만 5천 쌍 실험과 RI 검증 결과를 확인할 수 있습니다.
 
 - [분석 노트북](notebook.ipynb)과 [계산 코드](pf.py)에서 출발해 [기존 분석 결과](outputs/)를 확인할 수 있습니다.
